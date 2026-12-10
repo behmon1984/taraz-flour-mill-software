@@ -14,14 +14,14 @@ This is an archive, published as it was. It does not build as is (see
 
 ## Why plugins
 
-My previous project was wheat-purchase software for a flour mill. It grew into purchasing,
-sales and the weighbridge, and then we sold it to other mills. New customers wanted their
+Taraz exists because of my previous project, Asiaban: wheat-purchase software for a flour
+mill. It grew into purchasing, sales and the weighbridge, and then we sold it to other mills. New customers wanted their
 own features and report changes, which often had to be enabled for the earlier customers
 too, and some used different formulas for the same calculation. After five customers,
 fixing bugs and supporting everyone became exhausting, and with one developer, further
 development stopped.
 
-Taraz was built the other way round:
+I did not want to repeat that, so Taraz was built the other way round:
 
 1. **A fixed core.** Database access, PLC settings, users and privileges, shared forms
    (`src/B.Modules`, `src/Global Forms`).
@@ -82,10 +82,12 @@ password (now `CHANGE_ME` in the config files).
 ## Context
 
 Written in VB.NET (.NET Framework, Visual Studio 2013) between 2015 and 2018. The
-bag-counting work started at Samaneh Gostar Farabin Co., where we were designing
-a custom counter board around an ATmega128. I later continued it at my own company, Samaneh
-Pardaz Faragir Co. (SPF), with Delta PLCs on the lines; Taraz is the software from that
-period. Both companies are no longer active in this field.
+bag-counting work started at Samaneh Gostar Farabin Co. (registered 2015), where my partner
+and I were designing a custom counter board around an ATmega128. When that company moved
+to office services I handed it over. In 2016 I founded Samaneh Pardaz Faragir (SPF; formally
+registered in February 2018 as Rayan Andish Pishgam Pouyesh) and built the counter with
+Delta PLCs on the lines. Taraz is the software of that work. Neither company is active in
+this field today.
 
 ## License
 
