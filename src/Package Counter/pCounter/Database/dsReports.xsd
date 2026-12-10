@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsReports" targetNamespace="http://tempuri.org/dsReports.xsd" xmlns:mstns="http://tempuri.org/dsReports.xsd" xmlns="http://tempuri.org/dsReports.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="2" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="samaxschConn" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="samaxschConn (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.pCounter.My.MySettings.GlobalReference.Default.samaxschConn" Provider="MySql.Data.MySqlClient" />
+          <Connection AppSettingsPropertyName="samaxschConnectionString" ConnectionStringObject="server=localhost;user id=root;password=CHANGE_ME;persistsecurityinfo=True;database=samaxsch" IsAppSettingsProperty="false" Modifier="Assembly" Name="localhost(samaxsch)" ParameterPrefix="@" Provider="MySql.Data.MySqlClient" />
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="TarazDBConnectionString" IsAppSettingsProperty="true" Modifier="Assembly" Name="TarazDBConnectionString (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.pCounter.My.MySettings.GlobalReference.Default.TarazDBConnectionString" Provider="MySql.Data.MySqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vrptProductsTableAdapter" GeneratorDataComponentClassName="vrptProductsTableAdapter" Name="vrptProducts" UserDataComponentName="vrptProductsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectName="TarazDB.vrptproducts" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT * FROM vrptproducts</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="SupervisoryStockBagCount" DataSetColumn="SupervisoryStockBagCount" />
+              <Mapping SourceColumn="DateTime" DataSetColumn="DateTime" />
+              <Mapping SourceColumn="pDateTime" DataSetColumn="pDateTime" />
+              <Mapping SourceColumn="ProductID" DataSetColumn="ProductID" />
+              <Mapping SourceColumn="ProductName" DataSetColumn="ProductName" />
+              <Mapping SourceColumn="BagCount" DataSetColumn="BagCount" />
+              <Mapping SourceColumn="LadingBagCount" DataSetColumn="LadingBagCount" />
+              <Mapping SourceColumn="StockBagCount" DataSetColumn="StockBagCount" />
+              <Mapping SourceColumn="SalesBagCount" DataSetColumn="SalesBagCount" />
+              <Mapping SourceColumn="LostCount" DataSetColumn="LostCount" />
+              <Mapping SourceColumn="SupervisoryLadingBagCount" DataSetColumn="SupervisoryLadingBagCount" />
+              <Mapping SourceColumn="LadingOrStock" DataSetColumn="LadingOrStock" />
+              <Mapping SourceColumn="IsProduct" DataSetColumn="IsProduct" />
+              <Mapping SourceColumn="PreviousStockCount" DataSetColumn="PreviousStockCount" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="FillProductsReport" GenerateMethods="Fill" GenerateShortCommands="true" GeneratorSourceName="FillProductsReport" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillProductsReport">
+                <SelectCommand>
+                  <DbCommand CommandType="StoredProcedure" ModifiedByUser="true">
+                    <CommandText>`TarazDB`.`rptProducts`</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="ProductID" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="@ProductID" Precision="0" ProviderType="Int32" Scale="0" Size="0" SourceColumn="ProductID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" ColumnName="FromDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" ColumnName="ToDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ToDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="FillStocksReport" GenerateMethods="Fill" GenerateShortCommands="true" GeneratorSourceName="FillStocksReport" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy1" UserSourceName="FillStocksReport">
+                <SelectCommand>
+                  <DbCommand CommandType="StoredProcedure" ModifiedByUser="true">
+                    <CommandText>`TarazDB`.`rptStock`</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="SelectedProductID" DataSourceName="" DbType="String" Direction="Input" ParameterName="@SelectedProductID" Precision="0" ProviderType="VarChar" Scale="0" Size="0" SourceColumn="SelectedProductID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" ColumnName="FromDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" ColumnName="ToDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ToDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vrptShiftsTableAdapter" GeneratorDataComponentClassName="vrptShiftsTableAdapter" Name="vrptShifts" UserDataComponentName="vrptShiftsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectName="TarazDB.vrptShifts" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT DateTime, pDateTime, ShiftName, LineNumber FROM vrptShifts</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DateTime" DataSetColumn="DateTime" />
+              <Mapping SourceColumn="pDateTime" DataSetColumn="pDateTime" />
+              <Mapping SourceColumn="ShiftName" DataSetColumn="ShiftName" />
+              <Mapping SourceColumn="LineNumber" DataSetColumn="LineNumber" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="FillShiftsReport" GenerateMethods="Fill" GenerateShortCommands="true" GeneratorSourceName="FillShiftsReport" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="FillShiftsReport">
+                <SelectCommand>
+                  <DbCommand CommandType="StoredProcedure" ModifiedByUser="true">
+                    <CommandText>`TarazDB`.`rptShifts`</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="FromDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="ToDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ToDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="GroupByLine" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@GroupByLine" Precision="0" ProviderType="UByte" Scale="0" Size="0" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectType="Unknown" GenerateMethods="Get" GenerateShortCommands="true" GeneratorGetMethodName="GetStat_MaxCount" GeneratorSourceName="GetStat_MaxCount" GetMethodModifier="Public" GetMethodName="GetStat_MaxCount" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetStat_MaxCount" UserSourceName="GetStat_MaxCount">
+                <SelectCommand>
+                  <DbCommand CommandType="StoredProcedure" ModifiedByUser="true">
+                    <CommandText>`TarazDB`.`Stat_MaxCount`</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="FromDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="ToDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ToDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="GroupByLine" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@GroupByLine" Precision="0" ProviderType="UByte" Scale="0" Size="0" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectType="Unknown" GenerateMethods="Get" GenerateShortCommands="true" GeneratorGetMethodName="GetStat_MinCount" GeneratorSourceName="GetStat_MinCount" GetMethodModifier="Public" GetMethodName="GetStat_MinCount" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetStat_MinCount" UserSourceName="GetStat_MinCount">
+                <SelectCommand>
+                  <DbCommand CommandType="StoredProcedure" ModifiedByUser="true">
+                    <CommandText>`TarazDB`.`Stat_MinCount`</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="FromDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="ToDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ToDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="GroupByLine" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@GroupByLine" Precision="0" ProviderType="UByte" Scale="0" Size="0" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vrpt_averagetimingTableAdapter" GeneratorDataComponentClassName="vrpt_averagetimingTableAdapter" Name="vrpt_averagetiming" UserDataComponentName="vrpt_averagetimingTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectName="TarazDB.vrpt_averagetiming" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT DateTime, pDateTime, TotalCount, ShiftName, LineNumber, AverageSecond, PackingSpeed FROM vrpt_averagetiming</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="pDateTime" DataSetColumn="pDateTime" />
+              <Mapping SourceColumn="DateTime" DataSetColumn="DateTime" />
+              <Mapping SourceColumn="TotalCount" DataSetColumn="TotalCount" />
+              <Mapping SourceColumn="ShiftName" DataSetColumn="ShiftName" />
+              <Mapping SourceColumn="LineNumber" DataSetColumn="LineNumber" />
+              <Mapping SourceColumn="AverageSecond" DataSetColumn="AverageSecond" />
+              <Mapping SourceColumn="PackingSpeed" DataSetColumn="PackingSpeed" />
+            </Mappings>
+            <Sources>
+              <DbSource ConnectionRef="samaxschConn (MySettings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="FillAveragePackingTime" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetAveragePackingTime" GeneratorSourceName="FillAveragePackingTime" GetMethodModifier="Public" GetMethodName="GetAveragePackingTime" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetAveragePackingTime" UserSourceName="FillAveragePackingTime">
+                <SelectCommand>
+                  <DbCommand CommandType="StoredProcedure" ModifiedByUser="true">
+                    <CommandText>`tarazdb`.`rptAverageTiming`</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" ColumnName="FromDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@FromDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" ColumnName="ToDate" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="@ToDate" Precision="0" ProviderType="DateTime" Scale="0" Size="0" SourceColumn="DateTime" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" ColumnName="IsChart" DataSourceName="" DbType="Byte" Direction="Input" ParameterName="@IsChart" Precision="0" ProviderType="UByte" Scale="0" Size="0" SourceColumn="" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </Sources>
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsReports" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msdata:EnforceConstraints="False" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsReports" msprop:Generator_UserDSName="dsReports">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="vrptProducts" msprop:Generator_TableClassName="vrptProductsDataTable" msprop:Generator_TableVarName="tablevrptProducts" msprop:Generator_TablePropName="vrptProducts" msprop:Generator_RowDeletingName="vrptProductsRowDeleting" msprop:Generator_RowChangingName="vrptProductsRowChanging" msprop:Generator_RowEvHandlerName="vrptProductsRowChangeEventHandler" msprop:Generator_RowDeletedName="vrptProductsRowDeleted" msprop:Generator_UserTableName="vrptProducts" msprop:Generator_RowChangedName="vrptProductsRowChanged" msprop:Generator_RowEvArgName="vrptProductsRowChangeEvent" msprop:Generator_RowClassName="vrptProductsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SupervisoryStockBagCount" msprop:Generator_ColumnVarNameInTable="columnSupervisoryStockBagCount" msprop:Generator_ColumnPropNameInRow="SupervisoryStockBagCount" msprop:Generator_ColumnPropNameInTable="SupervisoryStockBagCountColumn" msprop:Generator_UserColumnName="SupervisoryStockBagCount" type="xs:short" />
+              <xs:element name="DateTime" msprop:Generator_ColumnVarNameInTable="columnDateTime" msprop:Generator_ColumnPropNameInRow="DateTime" msprop:Generator_ColumnPropNameInTable="DateTimeColumn" msprop:Generator_UserColumnName="DateTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="pDateTime" msprop:Generator_ColumnVarNameInTable="columnpDateTime" msprop:Generator_ColumnPropNameInRow="pDateTime" msprop:Generator_ColumnPropNameInTable="pDateTimeColumn" msprop:Generator_UserColumnName="pDateTime" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ProductID" msprop:Generator_ColumnVarNameInTable="columnProductID" msprop:Generator_ColumnPropNameInRow="ProductID" msprop:Generator_ColumnPropNameInTable="ProductIDColumn" msprop:Generator_UserColumnName="ProductID" type="xs:int" />
+              <xs:element name="ProductName" msprop:Generator_ColumnVarNameInTable="columnProductName" msprop:Generator_ColumnPropNameInRow="ProductName" msprop:Generator_ColumnPropNameInTable="ProductNameColumn" msprop:Generator_UserColumnName="ProductName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BagCount" msprop:Generator_ColumnVarNameInTable="columnBagCount" msprop:Generator_ColumnPropNameInRow="BagCount" msprop:Generator_ColumnPropNameInTable="BagCountColumn" msprop:Generator_UserColumnName="BagCount" type="xs:short" />
+              <xs:element name="LadingBagCount" msprop:Generator_ColumnVarNameInTable="columnLadingBagCount" msprop:Generator_ColumnPropNameInRow="LadingBagCount" msprop:Generator_ColumnPropNameInTable="LadingBagCountColumn" msprop:Generator_UserColumnName="LadingBagCount" type="xs:short" minOccurs="0" />
+              <xs:element name="StockBagCount" msprop:Generator_ColumnVarNameInTable="columnStockBagCount" msprop:Generator_ColumnPropNameInRow="StockBagCount" msprop:Generator_ColumnPropNameInTable="StockBagCountColumn" msprop:Generator_UserColumnName="StockBagCount" type="xs:short" minOccurs="0" />
+              <xs:element name="SalesBagCount" msprop:Generator_ColumnVarNameInTable="columnSalesBagCount" msprop:Generator_ColumnPropNameInRow="SalesBagCount" msprop:Generator_ColumnPropNameInTable="SalesBagCountColumn" msprop:Generator_UserColumnName="SalesBagCount" type="xs:short" />
+              <xs:element name="LostCount" msprop:Generator_ColumnVarNameInTable="columnLostCount" msprop:Generator_ColumnPropNameInRow="LostCount" msprop:Generator_ColumnPropNameInTable="LostCountColumn" msprop:Generator_UserColumnName="LostCount" type="xs:short" />
+              <xs:element name="SupervisoryLadingBagCount" msprop:Generator_ColumnVarNameInTable="columnSupervisoryLadingBagCount" msprop:Generator_ColumnPropNameInRow="SupervisoryLadingBagCount" msprop:Generator_ColumnPropNameInTable="SupervisoryLadingBagCountColumn" msprop:Generator_UserColumnName="SupervisoryLadingBagCount" type="xs:short" />
+              <xs:element name="LadingOrStock" msprop:Generator_ColumnVarNameInTable="columnLadingOrStock" msprop:Generator_ColumnPropNameInRow="LadingOrStock" msprop:Generator_ColumnPropNameInTable="LadingOrStockColumn" msprop:Generator_UserColumnName="LadingOrStock" type="xs:boolean" minOccurs="0" />
+              <xs:element name="IsProduct" msprop:Generator_ColumnVarNameInTable="columnIsProduct" msprop:Generator_ColumnPropNameInRow="IsProduct" msprop:Generator_ColumnPropNameInTable="IsProductColumn" msprop:Generator_UserColumnName="IsProduct" type="xs:boolean" minOccurs="0" />
+              <xs:element name="PreviousStockCount" msprop:Generator_ColumnVarNameInTable="columnPreviousStockCount" msprop:Generator_ColumnPropNameInRow="PreviousStockCount" msprop:Generator_ColumnPropNameInTable="PreviousStockCountColumn" msprop:Generator_UserColumnName="PreviousStockCount" type="xs:long" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vrptShifts" msprop:Generator_TableClassName="vrptShiftsDataTable" msprop:Generator_TableVarName="tablevrptShifts" msprop:Generator_TablePropName="vrptShifts" msprop:Generator_RowDeletingName="vrptShiftsRowDeleting" msprop:Generator_RowChangingName="vrptShiftsRowChanging" msprop:Generator_RowEvHandlerName="vrptShiftsRowChangeEventHandler" msprop:Generator_RowDeletedName="vrptShiftsRowDeleted" msprop:Generator_UserTableName="vrptShifts" msprop:Generator_RowChangedName="vrptShiftsRowChanged" msprop:Generator_RowEvArgName="vrptShiftsRowChangeEvent" msprop:Generator_RowClassName="vrptShiftsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DateTime" msprop:Generator_ColumnVarNameInTable="columnDateTime" msprop:Generator_ColumnPropNameInRow="DateTime" msprop:Generator_ColumnPropNameInTable="DateTimeColumn" msprop:Generator_UserColumnName="DateTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="pDateTime" msprop:Generator_ColumnVarNameInTable="columnpDateTime" msprop:Generator_ColumnPropNameInRow="pDateTime" msprop:Generator_ColumnPropNameInTable="pDateTimeColumn" msprop:Generator_UserColumnName="pDateTime" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TotalBagCount" msprop:Generator_ColumnVarNameInTable="columnTotalBagCount" msprop:Generator_ColumnPropNameInRow="TotalBagCount" msprop:Generator_ColumnPropNameInTable="TotalBagCountColumn" msprop:Generator_UserColumnName="TotalBagCount" type="xs:int" minOccurs="0" />
+              <xs:element name="ShiftName" msprop:Generator_ColumnVarNameInTable="columnShiftName" msprop:Generator_ColumnPropNameInRow="ShiftName" msprop:Generator_ColumnPropNameInTable="ShiftNameColumn" msprop:Generator_UserColumnName="ShiftName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LineNumber" msprop:Generator_ColumnVarNameInTable="columnLineNumber" msprop:Generator_ColumnPropNameInRow="LineNumber" msprop:Generator_ColumnPropNameInTable="LineNumberColumn" msprop:Generator_UserColumnName="LineNumber" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vrpt_averagetiming" msprop:Generator_TableClassName="vrpt_averagetimingDataTable" msprop:Generator_TableVarName="tablevrpt_averagetiming" msprop:Generator_RowChangedName="vrpt_averagetimingRowChanged" msprop:Generator_TablePropName="vrpt_averagetiming" msprop:Generator_RowDeletingName="vrpt_averagetimingRowDeleting" msprop:Generator_RowChangingName="vrpt_averagetimingRowChanging" msprop:Generator_RowEvHandlerName="vrpt_averagetimingRowChangeEventHandler" msprop:Generator_RowDeletedName="vrpt_averagetimingRowDeleted" msprop:Generator_RowClassName="vrpt_averagetimingRow" msprop:Generator_UserTableName="vrpt_averagetiming" msprop:Generator_RowEvArgName="vrpt_averagetimingRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="pDateTime" msprop:Generator_ColumnVarNameInTable="columnpDateTime" msprop:Generator_ColumnPropNameInRow="pDateTime" msprop:Generator_ColumnPropNameInTable="pDateTimeColumn" msprop:Generator_UserColumnName="pDateTime" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DateTime" msprop:Generator_ColumnVarNameInTable="columnDateTime" msprop:Generator_ColumnPropNameInRow="DateTime" msprop:Generator_ColumnPropNameInTable="DateTimeColumn" msprop:Generator_UserColumnName="DateTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TotalCount" msprop:Generator_ColumnVarNameInTable="columnTotalCount" msprop:Generator_ColumnPropNameInRow="TotalCount" msprop:Generator_ColumnPropNameInTable="TotalCountColumn" msprop:Generator_UserColumnName="TotalCount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ShiftName" msprop:Generator_ColumnVarNameInTable="columnShiftName" msprop:Generator_ColumnPropNameInRow="ShiftName" msprop:Generator_ColumnPropNameInTable="ShiftNameColumn" msprop:Generator_UserColumnName="ShiftName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LineNumber" msprop:Generator_ColumnVarNameInTable="columnLineNumber" msprop:Generator_ColumnPropNameInRow="LineNumber" msprop:Generator_ColumnPropNameInTable="LineNumberColumn" msprop:Generator_UserColumnName="LineNumber" type="xs:int" minOccurs="0" />
+              <xs:element name="AverageSecond" msprop:Generator_ColumnVarNameInTable="columnAverageSecond" msprop:Generator_ColumnPropNameInRow="AverageSecond" msprop:Generator_ColumnPropNameInTable="AverageSecondColumn" msprop:Generator_UserColumnName="AverageSecond" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TotalTime" msprop:Generator_ColumnVarNameInTable="columnTotalTime" msprop:Generator_ColumnPropNameInRow="TotalTime" msprop:Generator_ColumnPropNameInTable="TotalTimeColumn" msprop:Generator_UserColumnName="TotalTime" type="xs:duration" minOccurs="0" />
+              <xs:element name="PackingSpeed" msprop:Generator_ColumnVarNameInTable="columnPackingSpeed" msprop:Generator_ColumnPropNameInRow="PackingSpeed" msprop:Generator_ColumnPropNameInTable="PackingSpeedColumn" msprop:Generator_UserColumnName="PackingSpeed" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

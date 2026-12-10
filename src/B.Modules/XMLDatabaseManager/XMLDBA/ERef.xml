@@ -1,0 +1,437 @@
+﻿<dsERef xmlns="http://tempuri.org/dsERef.xsd">
+  <Errors>
+    <Code>1010</Code>
+    <Description>نام کاربری را وارد نمایید.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1011</Code>
+    <Description>نام کاربری وجود ندارد.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1012</Code>
+    <Description>نام کاربری وارد شده تعریف نشده است.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1020</Code>
+    <Description>کلمه عبور را وارد نمایید.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1021</Code>
+    <Description>کلمه عبور مرتبه {0} برای کاربر تعریف نشده است.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1030</Code>
+    <Description>نام کاربری و یا کلمه عبور اشتباه است.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1031</Code>
+    <Description>نام کاربری با کلمه عبور مرتبه {0} قبلا تعریف شده است.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1032</Code>
+    <Description>نام کاربری و یا کلمه عبور شناسایی نشد.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1040</Code>
+    <Description>سطوح دسترسی نمی تواند بدون مقدار باشد.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>IdentityErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>1110</Code>
+    <Description>پایگاه اطلاعات سطوح دسترسی یافت نشد.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>PriviligesErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>1210</Code>
+    <Description>خطا در ثبت سطح دسترسی کاربر انتخاب شده:</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>PriviligesManagerErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>1310</Code>
+    <Description>خطا در ثبت کاربر جدید:</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1311</Code>
+    <Description>نام کاربری جدید را وارد نمایید.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1312</Code>
+    <Description>کلمه عبور را وارد نمایید.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1320</Code>
+    <Description>خطا در تغییر کلمه عبور کابر:</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1321</Code>
+    <Description>نام کاربر را انتخاب نمایید.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1322</Code>
+    <Description>کلمه عبور جدید را وارد نمایید.</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>1330</Code>
+    <Description>خطا در حذف کاربر:</Description>
+    <errGroup>Authentication</errGroup>
+    <Subtitle>UserManagerErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>2010</Code>
+    <Description>خطا در ثبت {0}</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>ProductsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2011</Code>
+    <Description>نام {0} را وارد نمایید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>ProductsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2020</Code>
+    <Description>خطا در ثبت تغییرات {0}</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>ProductsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2030</Code>
+    <Description>خطا در حذف {0} انتخاب شده</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>ProductsErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>2110</Code>
+    <Description>خطا در ثبت تعریف سیلو</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2111</Code>
+    <Description>تاریخ را به فرمت صحیح (xxxx/xx/xx) وارد نمایید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2112</Code>
+    <Description>یکی از محصولات را انتخاب نمایید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2113</Code>
+    <Description>شماره سیلو باید عددی بزرگتر از صفر باشد.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2120</Code>
+    <Description>خطا در ثبت تغییرات تعاریف سیلوها:</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2130</Code>
+    <Description>خطا در حذف تعریف سیلو(های) انتخاب شده:</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>2210</Code>
+    <Description>خطا در ثبت نوع سیلو</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2211</Code>
+    <Description>عنوان نوع سیلو را وارد نمایید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2212</Code>
+    <Description>جهت ثبت فرمول محاسبه حجم سیلو باید حداقل یک متغیر تعریف کنید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2213</Code>
+    <Description>فرمول محاسبه حجم سیلو را وارد نمایید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>22140</Code>
+    <Description>از یک یا چند متغیر تعریف شده استفاده نشده است؛</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>22141</Code>
+    <Description>متغیرهای بلااستفاده را حذف کنید.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2220</Code>
+    <Description>خطا در ثبت تغییرات انواع سیلوها:</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2230</Code>
+    <Description>خطا در حذف سطر(های) انتخاب شده:</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SilosTypeErrors</Subtitle>
+  </Errors>
+  
+  <Errors>
+    <Code>2310</Code>
+    <Description>خطا در ثبت شیفت های کاری در PLC.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>ShiftDefinitionsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2320</Code>
+    <Description>خطا در اتصالات شبکه.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>ShiftDefinitionsErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>2410</Code>
+    <Description>خطا در خواندن اطلاعات از PLC.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SyncToDatabaseErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2420</Code>
+    <Description>خطا در اتصالات شبکه.</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SyncToDatabaseErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>2430</Code>
+    <Description>خطا در انتقال اطلاعات از PLC به پایگاه داده:</Description>
+    <errGroup>gForms</errGroup>
+    <Subtitle>SyncToDatabaseErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>3010</Code>
+    <Description>خطا در ثبت شیفت کاری:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3011</Code>
+    <Description>تاریخ را به فرمت صحیح (xxxx/xx/xx) وارد نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3012</Code>
+    <Description>عنوان شیفت را وارد نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3013</Code>
+    <Description>ساعت شروع شیفت را به فرمت صحیح (xx:xx:xx) وارد نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3014</Code>
+    <Description>ساعت پایان شیفت را به فرمت صحیح (xx:xx:xx) وارد نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3015</Code>
+    <Description>شماره خط باید عددی مابین 1 و تعداد خطوط بسته بندی باشد.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3020</Code>
+    <Description>خطا در ثبت تغییرات شیفت های کاری:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3030</Code>
+    <Description>خطا در حذف شیفت (های) کاری انتخاب شده:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3040</Code>
+    <Description>هیچ شیفت فعالی وجود ندارد.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>ShiftSettingErrors</Subtitle>
+  </Errors>
+  
+  <Errors>
+    <Code>3110</Code>
+    <Description>خطا در ثبت خطای بسته بندی:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>LostBagsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3111</Code>
+    <Description>تاریخ را به فرمت صحیح (xxxx/xx/xx) وارد نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>LostBagsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3112</Code>
+    <Description>تعداد کیسه باید عددی بزرگتر از صفر باشد.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>LostBagsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3113</Code>
+    <Description>خطا در ثبت تغییرات خطاهای بسته بندی</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>LostBagsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3114</Code>
+    <Description>خطا در حذف خطا(های) انتخاب شده</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>LostBagsErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>3210</Code>
+    <Description>خطا در ثبت حواله فروش:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>SaleReceiptsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3211</Code>
+    <Description>تاریخ را به فرمت صحیح (xxxx/xx/xx) وارد نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>SaleReceiptsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3212</Code>
+    <Description>یکی از محصولات را انتخاب نمایید.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>SaleReceiptsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3213</Code>
+    <Description>تعداد کیسه باید عددی بزرگتر از صفر باشد.</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>SaleReceiptsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3214</Code>
+    <Description>خطا در ثبت تغییرات حوالجات فروش:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>SaleReceiptsErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3215</Code>
+    <Description>خطا در حذف حواله (های) انتخاب شده:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>SaleReceiptsErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>3310</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3311</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3312</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>3314</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>pCounter</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>4010</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>FlourSiloLM</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>4011</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>FlourSiloLM</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>4012</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>FlourSiloLM</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+  <Errors>
+    <Code>4013</Code>
+    <Description>خطا در پایگاه اطلاعات سطوح دسترسی:</Description>
+    <errGroup>FlourSiloLM</errGroup>
+    <Subtitle>MainFormOverrideErrors</Subtitle>
+  </Errors>
+
+  <Errors>
+    <Code>0100</Code>
+    <Description>خطا در خواندن پارامترهای سیلو-محصول:</Description>
+    <errGroup>FlourSiloLM</errGroup>
+    <Subtitle>MeasuringProgressErrors</Subtitle>
+  </Errors>
+    
+</dsERef>

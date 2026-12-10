@@ -1,0 +1,281 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{27400AC8-E466-4A61-8275-16A850C29D27}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <StartupObject>
+    </StartupObject>
+    <RootNamespace>gForms</RootNamespace>
+    <AssemblyName>GlobalForms</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>None</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AdvancedHMIControls">
+      <HintPath>..\..\AddOns\AdvancedHMIBetaV384\AdvancedHMIControls\bin\Release\AdvancedHMIControls.dll</HintPath>
+    </Reference>
+    <Reference Include="AdvancedHMIDrivers">
+      <HintPath>..\..\AddOns\AdvancedHMIBetaV384\AdvancedHMIControls\bin\Release\AdvancedHMIDrivers.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Data.v15.1, Version=15.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v15.1, Version=15.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v15.1, Version=15.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v15.1, Version=15.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v15.1, Version=15.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Eval3">
+      <HintPath>..\..\AddOns\Eval3Lib\bin\Release\Eval3.dll</HintPath>
+    </Reference>
+    <Reference Include="MfgControl.AdvancedHMI.Controls">
+      <HintPath>..\..\AddOns\AdvancedHMIBetaV384\AdvancedHMIControls\bin\Release\MfgControl.AdvancedHMI.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="MfgControl.AdvancedHMI.Drivers">
+      <HintPath>..\..\AddOns\AdvancedHMIBetaV384\AdvancedHMIControls\bin\Release\MfgControl.AdvancedHMI.Drivers.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=6.9.7.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\MySQL\MySQL Connector Net 6.9.7\Assemblies\v4.0\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpAESCrypt">
+      <HintPath>..\..\AddOns\Cryptor\SharpAESCrypt.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="eRef.gForms" />
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+    <Import Include="XMLDBManager" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Database\dsPLCSettings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPLCSettings.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Database\dsSAMAX.vb">
+      <DependentUpon>dsSAMAX.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DB\frmSyncToDatabase.Designer.vb">
+      <DependentUpon>frmSyncToDatabase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DB\frmSyncToDatabase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Definitions\frmSilosType.Designer.vb">
+      <DependentUpon>frmSilosType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Definitions\frmSilosType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Interfaces\IFactorySpecifiedForms.vb" />
+    <Compile Include="Interfaces\ISyncToDatabase.vb" />
+    <Compile Include="Modules\DatabaseOperations\DBOperations.vb" />
+    <Compile Include="Modules\Eval\EvalFunctions.vb" />
+    <Compile Include="Modules\My\Settings.Override.vb" />
+    <Compile Include="Modules\Override Classes\SiloTypeDialog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\Pinger.vb" />
+    <Compile Include="Database\dsSAMAX.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsSAMAX.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Definitions\frmProducts.Designer.vb">
+      <DependentUpon>frmProducts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Definitions\frmProducts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Definitions\frmSilos.Designer.vb">
+      <DependentUpon>frmSilos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Definitions\frmSilos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\Calendar.vb" />
+    <Compile Include="Modules\Extension Modules\CalendarExtenssion.vb" />
+    <Compile Include="Modules\Extension Modules\CatchMessageExtenssion.vb" />
+    <Compile Include="Modules\Extension Modules\MessageBoxExtenssion.vb" />
+    <Compile Include="Modules\mdlGlobalVariables.vb" />
+    <Compile Include="Modules\PublicTypes.vb" />
+    <Compile Include="Modules\Override Classes\ProductDialog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\ShiftDefinitions\ShiftDefinitions.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="UserControls\LevelMeter\ucMiorLevelIndicator.Designer.vb">
+      <DependentUpon>ucMiorLevelIndicator.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\LevelMeter\ucMiorLevelIndicator.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\LevelMeter\ucMajorLevelIndicator.Designer.vb">
+      <DependentUpon>ucMajorLevelIndicator.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\LevelMeter\ucMajorLevelIndicator.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\DB\frmSyncToDatabase.resx">
+      <DependentUpon>frmSyncToDatabase.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Definitions\frmSilosType.resx">
+      <DependentUpon>frmSilosType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Definitions\frmProducts.resx">
+      <DependentUpon>frmProducts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Definitions\frmSilos.resx">
+      <DependentUpon>frmSilos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\LevelMeter\ucMiorLevelIndicator.resx">
+      <DependentUpon>ucMiorLevelIndicator.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\LevelMeter\ucMajorLevelIndicator.resx">
+      <DependentUpon>ucMajorLevelIndicator.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Database\dsPLCSettings.xsc">
+      <DependentUpon>dsPLCSettings.xsd</DependentUpon>
+    </None>
+    <None Include="Database\dsPLCSettings.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPLCSettings.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Database\dsPLCSettings.xss">
+      <DependentUpon>dsPLCSettings.xsd</DependentUpon>
+    </None>
+    <None Include="Database\dsSAMAX.xsc">
+      <DependentUpon>dsSAMAX.xsd</DependentUpon>
+    </None>
+    <None Include="Database\dsSAMAX.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsSAMAX.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Database\dsSAMAX.xss">
+      <DependentUpon>dsSAMAX.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Database\PLCSettings.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\B.Modules\XMLDatabaseManager\XMLDBA\XMLDBManager.vbproj">
+      <Project>{1bca6306-7bb2-4516-b2e9-baee0161d81c}</Project>
+      <Name>XMLDBManager</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4CBD-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

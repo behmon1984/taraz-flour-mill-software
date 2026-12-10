@@ -1,0 +1,25 @@
+﻿<dsPLCSettings xmlns="http://tempuri.org/dsPLCSettings.xsd">
+
+  <PLCSetting>
+    <MAC>00-00-00-00-00-00</MAC>
+    <IP>192.168.1.5</IP>
+    <CoilsAddress>2058</CoilsAddress>
+    <CoilsCount>10</CoilsCount>
+    <RegistersAddress>4096</RegistersAddress>
+    <RegistersCount>30</RegistersCount>
+    <LineCount>2</LineCount>
+    <TankCount>1</TankCount>
+    <SiloCount>5</SiloCount>
+    <TankSilo_Offset>1</TankSilo_Offset>
+    <Pipe_Offset>0</Pipe_Offset>
+    <Tank_Offset>5</Tank_Offset>
+    <TankCounter_Offset>68</TankCounter_Offset>
+    <LineRTC_Offset>11</LineRTC_Offset>
+    <TankRTC_Offset>54</TankRTC_Offset>
+    <SiloCounter_Offset>2</SiloCounter_Offset>
+    <RetentiveStart>2000</RetentiveStart>
+    <RetentiveEnd>3919</RetentiveEnd>
+    <IsMaster>true</IsMaster>
+  </PLCSetting>
+  
+</dsPLCSettings>

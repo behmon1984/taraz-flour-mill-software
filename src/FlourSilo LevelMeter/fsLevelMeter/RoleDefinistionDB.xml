@@ -1,0 +1,107 @@
+<dsRoleDefinition xmlns="http://tempuri.org/dsRoleDefinition.xsd">
+
+  <GroupPriviliges>
+    <GroupID>1</GroupID>
+    <GroupName>Schematic</GroupName>
+    <GroupTitle>نمایش شماتیک - شماتیک</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>2</GroupID>
+    <GroupName>Database</GroupName>
+    <GroupTitle>نمایش شماتیک - بانک اطلاعاتی</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>3</GroupID>
+    <GroupName>Definitions</GroupName>
+    <GroupTitle>نمایش شماتیک - ثبت و ویرایش پیش تعاریف</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>4</GroupID>
+    <GroupName>RptTables</GroupName>
+    <GroupTitle>گزارشات - جداول اطلاعاتی</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>5</GroupID>
+    <GroupName>RptChart</GroupName>
+    <GroupTitle>گزارشات - نمودارهای مدیریتی</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>6</GroupID>
+    <GroupName>DatabaseOperations</GroupName>
+    <GroupTitle>تنظیمات مدیریتی - عملیات بانک اطلاعاتی</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>7</GroupID>
+    <GroupName>UserManager</GroupName>
+    <GroupTitle>تنظیمات مدیریتی - کاربران و سطوح دسترسی</GroupTitle>
+    <ApplicationCode>2</ApplicationCode>
+  </GroupPriviliges>
+  
+  
+  <ItemPriviliges>
+    <ItemName>Schematic</ItemName>
+    <ItemTitle>نمایش آنلاین</ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>LoadPLCBackup</ItemName>
+    <ItemTitle>نمایش اطلاعات ذخیره شده</ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>PLCAddressSettings</ItemName>
+    <ItemTitle>تنظیمات PLC</ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>  
+  <ItemPriviliges>
+    <ItemName>SyncToDB</ItemName>
+    <ItemTitle>همگام سازی با بانک اطلاعاتی</ItemTitle>
+    <GroupID>2</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>DBSettings</ItemName>
+    <ItemTitle>تنظیمات بانک اطلاعاتی</ItemTitle>
+    <GroupID>2</GroupID>
+  </ItemPriviliges>  
+  <ItemPriviliges>
+    <ItemName>Silos</ItemName>
+    <ItemTitle>سیلوها</ItemTitle>
+    <GroupID>3</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>SilosType</ItemName>
+    <ItemTitle>نوع سیلوها</ItemTitle>
+    <GroupID>3</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Products</ItemName>
+    <ItemTitle>محصولات</ItemTitle>
+    <GroupID>3</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Backup</ItemName>
+    <ItemTitle>تهیه پشتیبان</ItemTitle>
+    <GroupID>6</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Restore</ItemName>
+    <ItemTitle>بازگردانی پشتیبان</ItemTitle>
+    <GroupID>6</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>UserManager</ItemName>
+    <ItemTitle>عملیات کاربران</ItemTitle>
+    <GroupID>7</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>PriviligesManager</ItemName>
+    <ItemTitle>سطوح دسترسی</ItemTitle>
+    <GroupID>7</GroupID>
+  </ItemPriviliges>
+</dsRoleDefinition>

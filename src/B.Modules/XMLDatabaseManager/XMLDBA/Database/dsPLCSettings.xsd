@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsPLCSettings" targetNamespace="http://tempuri.org/dsPLCSettings.xsd" xmlns:mstns="http://tempuri.org/dsPLCSettings.xsd" xmlns="http://tempuri.org/dsPLCSettings.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsPLCSettings" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsPLCSettings" msprop:Generator_UserDSName="dsPLCSettings">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PLCSetting" msprop:Generator_TableClassName="PLCSettingDataTable" msprop:Generator_TableVarName="tablePLCSetting" msprop:Generator_TablePropName="PLCSetting" msprop:Generator_RowDeletingName="PLCSettingRowDeleting" msprop:Generator_RowChangingName="PLCSettingRowChanging" msprop:Generator_RowEvHandlerName="PLCSettingRowChangeEventHandler" msprop:Generator_RowDeletedName="PLCSettingRowDeleted" msprop:Generator_UserTableName="PLCSetting" msprop:Generator_RowChangedName="PLCSettingRowChanged" msprop:Generator_RowEvArgName="PLCSettingRowChangeEvent" msprop:Generator_RowClassName="PLCSettingRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SettingName" msprop:Generator_ColumnVarNameInTable="columnSettingName" msprop:Generator_ColumnPropNameInRow="SettingName" msprop:Generator_ColumnPropNameInTable="SettingNameColumn" msprop:Generator_UserColumnName="SettingName" type="xs:string" minOccurs="0" />
+              <xs:element name="SettingValue" msprop:Generator_ColumnVarNameInTable="columnSettingValue" msprop:Generator_ColumnPropNameInRow="SettingValue" msprop:Generator_ColumnPropNameInTable="SettingValueColumn" msprop:Generator_UserColumnName="SettingValue" type="xs:string" minOccurs="0" />
+              <xs:element name="ValueType" msprop:Generator_ColumnVarNameInTable="columnValueType" msprop:Generator_ColumnPropNameInRow="ValueType" msprop:Generator_ColumnPropNameInTable="ValueTypeColumn" msprop:Generator_UserColumnName="ValueType" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

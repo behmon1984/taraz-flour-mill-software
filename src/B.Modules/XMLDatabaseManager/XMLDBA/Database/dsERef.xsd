@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsERef" targetNamespace="http://tempuri.org/dsERef.xsd" xmlns:mstns="http://tempuri.org/dsERef.xsd" xmlns="http://tempuri.org/dsERef.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsERef" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsERef" msprop:Generator_UserDSName="dsERef">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Errors" msprop:Generator_TableClassName="ErrorsDataTable" msprop:Generator_TableVarName="tableErrors" msprop:Generator_RowChangedName="ErrorsRowChanged" msprop:Generator_TablePropName="Errors" msprop:Generator_RowDeletingName="ErrorsRowDeleting" msprop:Generator_RowChangingName="ErrorsRowChanging" msprop:Generator_RowEvHandlerName="ErrorsRowChangeEventHandler" msprop:Generator_RowDeletedName="ErrorsRowDeleted" msprop:Generator_RowClassName="ErrorsRow" msprop:Generator_UserTableName="Errors" msprop:Generator_RowEvArgName="ErrorsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Code" msprop:Generator_ColumnVarNameInTable="columnCode" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_UserColumnName="Code" type="xs:string" minOccurs="0" />
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" type="xs:string" minOccurs="0" />
+              <xs:element name="errGroup" msprop:Generator_ColumnVarNameInTable="columnerrGroup" msprop:Generator_ColumnPropNameInRow="errGroup" msprop:Generator_ColumnPropNameInTable="errGroupColumn" msprop:Generator_UserColumnName="errGroup" type="xs:string" minOccurs="0" />
+              <xs:element name="Subtitle" msprop:Generator_ColumnVarNameInTable="columnSubtitle" msprop:Generator_ColumnPropNameInRow="Subtitle" msprop:Generator_ColumnPropNameInTable="SubtitleColumn" msprop:Generator_UserColumnName="Subtitle" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

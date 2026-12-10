@@ -1,0 +1,158 @@
+<dsRoleDefinition xmlns="http://tempuri.org/dsRoleDefinition.xsd">
+
+  <GroupPriviliges>
+    <GroupID>1</GroupID>
+    <GroupName>Schematic</GroupName>
+    <GroupTitle>نمایش شماتیک - شماتیک</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>2</GroupID>
+    <GroupName>Database</GroupName>
+    <GroupTitle>نمایش شماتیک - بانک اطلاعاتی</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>3</GroupID>
+    <GroupName>DataEntry</GroupName>
+    <GroupTitle>نمایش شماتیک - ورود اطلاعات</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>4</GroupID>
+    <GroupName>Definitions</GroupName>
+    <GroupTitle>نمایش شماتیک - ثبت و ویرایش پیش تعاریف</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>5</GroupID>
+    <GroupName>RptTables</GroupName>
+    <GroupTitle>گزارشات - جداول اطلاعاتی</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>6</GroupID>
+    <GroupName>RptChart</GroupName>
+    <GroupTitle>گزارشات - نمودارهای مدیریتی</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>7</GroupID>
+    <GroupName>DatabaseOperations</GroupName>
+    <GroupTitle>تنظیمات مدیریتی - عملیات بانک اطلاعاتی</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  <GroupPriviliges>
+    <GroupID>8</GroupID>
+    <GroupName>UserManager</GroupName>
+    <GroupTitle>تنظیمات مدیریتی - کاربران و سطوح دسترسی</GroupTitle>
+    <ApplicationCode>1</ApplicationCode>
+  </GroupPriviliges>
+  
+  
+  <ItemPriviliges>
+    <ItemName>Schematic</ItemName>
+    <ItemTitle>نمایش آنلاین</ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>LoadPLCBackup</ItemName>
+    <ItemTitle>نمایش اطلاعات ذخیره شده</ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>PLCAddressSettings</ItemName>
+    <ItemTitle>تنظیمات PLC</ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>SyncToDB</ItemName>
+    <ItemTitle>همگام سازی با بانک اطلاعاتی</ItemTitle>
+    <GroupID>2</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>DBSettings</ItemName>
+    <ItemTitle>تنظیمات بانک اطلاعاتی</ItemTitle>
+    <GroupID>2</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>SaleReceipts</ItemName>
+    <ItemTitle>ثبت حوالجات فروش</ItemTitle>
+    <GroupID>3</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>LostBags</ItemName>
+    <ItemTitle>خطاهای بسته بندی</ItemTitle>
+    <GroupID>3</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Silos</ItemName>
+    <ItemTitle>سیلوها</ItemTitle>
+    <GroupID>4</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>ShiftSetting</ItemName>
+    <ItemTitle>تنظیم شیفت های کاری</ItemTitle>
+    <GroupID>4</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Products</ItemName>
+    <ItemTitle>محصولات</ItemTitle>
+    <GroupID>4</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>RptToday</ItemName>
+    <ItemTitle>گزارش کارکرد روز</ItemTitle>
+    <GroupID>5</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>RptProducts</ItemName>
+    <ItemTitle>گزارش محصولات</ItemTitle>
+    <GroupID>5</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>RptStock</ItemName>
+    <ItemTitle>گزارش انبار</ItemTitle>
+    <GroupID>5</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>RptShifts</ItemName>
+    <ItemTitle>گزارش راندمان شیفت کاری</ItemTitle>
+    <GroupID>5</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>ChartProducts</ItemName>
+    <ItemTitle>نمودار محصولات</ItemTitle>
+    <GroupID>6</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>ChartStock</ItemName>
+    <ItemTitle>نمودار انبار</ItemTitle>
+    <GroupID>6</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>ChartShifts</ItemName>
+    <ItemTitle>نمودار راندمان شیفت های کاری</ItemTitle>
+    <GroupID>6</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Backup</ItemName>
+    <ItemTitle>تهیه پشتیبان</ItemTitle>
+    <GroupID>7</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>Restore</ItemName>
+    <ItemTitle>بازگردانی پشتیبان</ItemTitle>
+    <GroupID>7</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>UserManager</ItemName>
+    <ItemTitle>عملیات کاربران</ItemTitle>
+    <GroupID>8</GroupID>
+  </ItemPriviliges>
+  <ItemPriviliges>
+    <ItemName>PriviligesManager</ItemName>
+    <ItemTitle>سطوح دسترسی</ItemTitle>
+    <GroupID>8</GroupID>
+  </ItemPriviliges>
+</dsRoleDefinition>

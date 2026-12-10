@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsRoleDefinition" targetNamespace="http://tempuri.org/dsRoleDefinition.xsd" xmlns:mstns="http://tempuri.org/dsRoleDefinition.xsd" xmlns="http://tempuri.org/dsRoleDefinition.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsRoleDefinition" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="dsRoleDefinition" msprop:Generator_UserDSName="dsRoleDefinition">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ItemPriviliges" msprop:Generator_TableClassName="ItemPriviligesDataTable" msprop:Generator_TableVarName="tableItemPriviliges" msprop:Generator_TablePropName="ItemPriviliges" msprop:Generator_RowDeletingName="ItemPriviligesRowDeleting" msprop:Generator_RowChangingName="ItemPriviligesRowChanging" msprop:Generator_RowEvHandlerName="ItemPriviligesRowChangeEventHandler" msprop:Generator_RowDeletedName="ItemPriviligesRowDeleted" msprop:Generator_UserTableName="ItemPriviliges" msprop:Generator_RowChangedName="ItemPriviligesRowChanged" msprop:Generator_RowEvArgName="ItemPriviligesRowChangeEvent" msprop:Generator_RowClassName="ItemPriviligesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_UserColumnName="ItemName" type="xs:string" minOccurs="0" />
+              <xs:element name="ItemTitle" msprop:Generator_ColumnVarNameInTable="columnItemTitle" msprop:Generator_ColumnPropNameInRow="ItemTitle" msprop:Generator_ColumnPropNameInTable="ItemTitleColumn" msprop:Generator_UserColumnName="ItemTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="GroupID" msprop:Generator_ColumnVarNameInTable="columnGroupID" msprop:Generator_ColumnPropNameInRow="GroupID" msprop:Generator_ColumnPropNameInTable="GroupIDColumn" msprop:Generator_UserColumnName="GroupID" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="GroupPriviliges" msprop:Generator_TableClassName="GroupPriviligesDataTable" msprop:Generator_TableVarName="tableGroupPriviliges" msprop:Generator_RowChangedName="GroupPriviligesRowChanged" msprop:Generator_TablePropName="GroupPriviliges" msprop:Generator_RowDeletingName="GroupPriviligesRowDeleting" msprop:Generator_RowChangingName="GroupPriviligesRowChanging" msprop:Generator_RowEvHandlerName="GroupPriviligesRowChangeEventHandler" msprop:Generator_RowDeletedName="GroupPriviligesRowDeleted" msprop:Generator_RowClassName="GroupPriviligesRow" msprop:Generator_UserTableName="GroupPriviliges" msprop:Generator_RowEvArgName="GroupPriviligesRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="GroupID" msprop:Generator_ColumnVarNameInTable="columnGroupID" msprop:Generator_ColumnPropNameInRow="GroupID" msprop:Generator_ColumnPropNameInTable="GroupIDColumn" msprop:Generator_UserColumnName="GroupID" type="xs:int" minOccurs="0" />
+              <xs:element name="GroupName" msprop:Generator_ColumnVarNameInTable="columnGroupName" msprop:Generator_ColumnPropNameInRow="GroupName" msprop:Generator_ColumnPropNameInTable="GroupNameColumn" msprop:Generator_UserColumnName="GroupName" type="xs:string" minOccurs="0" />
+              <xs:element name="GroupTitle" msprop:Generator_ColumnVarNameInTable="columnGroupTitle" msprop:Generator_ColumnPropNameInRow="GroupTitle" msprop:Generator_ColumnPropNameInTable="GroupTitleColumn" msprop:Generator_UserColumnName="GroupTitle" type="xs:string" minOccurs="0" />
+              <xs:element name="ApplicationCode" msprop:Generator_ColumnVarNameInTable="columnApplicationCode" msprop:Generator_ColumnPropNameInRow="ApplicationCode" msprop:Generator_ColumnPropNameInTable="ApplicationCodeColumn" msprop:Generator_UserColumnName="ApplicationCode" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,3 @@
+﻿Module mdlPublicTypes
+
+End Module

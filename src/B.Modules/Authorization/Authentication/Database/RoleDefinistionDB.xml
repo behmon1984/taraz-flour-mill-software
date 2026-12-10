@@ -1,0 +1,15 @@
+<dsRoleDefinition xmlns="http://tempuri.org/dsRoleDefinition.xsd">
+ 
+  <GroupPriviliges>
+    <GroupID>1</GroupID>
+    <GroupName></GroupName>
+    <GroupTitle></GroupTitle>
+    <ApplicationCode>0</ApplicationCode>
+  </GroupPriviliges>
+  
+  <ItemPriviliges>
+    <ItemName></ItemName>
+    <ItemTitle></ItemTitle>
+    <GroupID>1</GroupID>
+  </ItemPriviliges>
+</dsRoleDefinition>
